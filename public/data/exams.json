@@ -1,9 +1,9 @@
 [
   {
     "id": "mod-linear-algebra-exam-1",
-    "slug": "final-exam",
-    "title": "线性代数学习与题库训练 核心期末综合自测",
-    "summary": "全面检验您对 线性代数学习与题库训练 所有阶段知识体系的掌握程度。",
+    "slug": "basic-exam",
+    "title": "线性代数 基础入门测评",
+    "summary": "覆盖行列式计算、矩阵基本运算与转置等入门知识点，适合初学与期末复习起步自测。",
     "difficulty": "easy",
     "questionIds": [
       "mod-linear-algebra-q-1",
@@ -11,21 +11,54 @@
       "mod-linear-algebra-q-3",
       "mod-linear-algebra-q-4",
       "mod-linear-algebra-q-5",
-      "mod-linear-algebra-q-6"
+      "mod-linear-algebra-q-15",
+      "mod-linear-algebra-q-19",
+      "mod-linear-algebra-q-20",
+      "mod-linear-algebra-q-23"
     ],
-    "timeLimitMinutes": 60,
+    "timeLimitMinutes": 15,
     "passingScore": 60
   },
   {
     "id": "mod-linear-algebra-exam-2",
-    "slug": "basic-exam",
-    "title": "线性代数学习与题库训练 基础概念快速评估",
-    "summary": "针对核心基础概念的摸底评估，题目精炼。",
-    "difficulty": "easy",
+    "slug": "advanced-exam",
+    "title": "线性代数 进阶强化训练",
+    "summary": "聚焦可逆矩阵、向量组线性相关性、线性方程组解的判定与特征值等核心考点的强化练习。",
+    "difficulty": "medium",
     "questionIds": [
-      "mod-linear-algebra-q-1",
-      "mod-linear-algebra-q-2",
-      "mod-linear-algebra-q-3"
+      "mod-linear-algebra-q-6",
+      "mod-linear-algebra-q-7",
+      "mod-linear-algebra-q-8",
+      "mod-linear-algebra-q-9",
+      "mod-linear-algebra-q-10",
+      "mod-linear-algebra-q-14",
+      "mod-linear-algebra-q-16",
+      "mod-linear-algebra-q-17",
+      "mod-linear-algebra-q-18",
+      "mod-linear-algebra-q-21"
+    ],
+    "timeLimitMinutes": 25,
+    "passingScore": 60
+  },
+  {
+    "id": "mod-linear-algebra-exam-3",
+    "slug": "mock-exam",
+    "title": "线性代数 综合模拟考卷",
+    "summary": "综合秩的不等式、实对称矩阵、相似对角化与二次型正定判别的全真模拟卷，检验整体掌握程度。",
+    "difficulty": "hard",
+    "questionIds": [
+      "mod-linear-algebra-q-5",
+      "mod-linear-algebra-q-8",
+      "mod-linear-algebra-q-10",
+      "mod-linear-algebra-q-11",
+      "mod-linear-algebra-q-12",
+      "mod-linear-algebra-q-13",
+      "mod-linear-algebra-q-16",
+      "mod-linear-algebra-q-17",
+      "mod-linear-algebra-q-18",
+      "mod-linear-algebra-q-21",
+      "mod-linear-algebra-q-22",
+      "mod-linear-algebra-q-24"
     ],
     "timeLimitMinutes": 30,
     "passingScore": 60

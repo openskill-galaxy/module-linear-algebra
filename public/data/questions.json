@@ -1,218 +1,428 @@
 [
   {
     "id": "mod-linear-algebra-q-1",
-    "slug": "question-course-1-2",
+    "slug": "question-1",
     "type": "single",
-    "stem": "在学习 [线性代数学习与题库训练] 的过程里，关于“线性代数学习与题库训练 环境依赖搭建与运行机制”的核心考点，以下表述最为准确的是？",
+    "stem": "计算二阶行列式 |1 2; 3 4|（第一行为 1、2，第二行为 3、4）的值。",
     "options": [
-      {
-        "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
-      },
-      {
-        "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
-      },
-      {
-        "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
-      },
-      {
-        "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
-      }
+      { "key": "A", "text": "-2" },
+      { "key": "B", "text": "2" },
+      { "key": "C", "text": "10" },
+      { "key": "D", "text": "-10" }
     ],
-    "answer": [
-      "0"
-    ],
-    "explanation": "关于“线性代数学习与题库训练 环境依赖搭建与运行机制”的正确答案为 A。解析：在 线性代数学习与题库训练 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
-    "tags": [
-      "线性代数学习与题库训练",
-      "基础考点"
-    ],
-    "difficulty": "medium",
-    "chapter": "course-1",
+    "answer": ["A"],
+    "explanation": "二阶行列式按对角线法则计算：主对角线乘积减副对角线乘积，即 1×4 − 2×3 = 4 − 6 = −2。选 B 的同学是忘了符号，选 C/D 的是把乘法做成了加法组合，注意公式是 ad − bc。",
+    "tags": ["行列式"],
+    "difficulty": "easy",
+    "chapter": "mod-linear-algebra-c-1",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 2
   },
   {
     "id": "mod-linear-algebra-q-2",
-    "slug": "question-course-1-3",
+    "slug": "question-2",
     "type": "single",
-    "stem": "在学习 [线性代数学习与题库训练] 的过程里，关于“线性代数学习与题库训练 配置文件覆盖与属性解析”的核心考点，以下表述最为准确的是？",
+    "stem": "设 A 为 n 阶方阵，E 为 n 阶单位矩阵，则 AE 等于什么？",
     "options": [
-      {
-        "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
-      },
-      {
-        "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
-      },
-      {
-        "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
-      },
-      {
-        "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
-      }
+      { "key": "A", "text": "E" },
+      { "key": "B", "text": "A" },
+      { "key": "C", "text": "零矩阵" },
+      { "key": "D", "text": "A 的逆矩阵" }
     ],
-    "answer": [
-      "0"
-    ],
-    "explanation": "关于“线性代数学习与题库训练 配置文件覆盖与属性解析”的正确答案为 A。解析：在 线性代数学习与题库训练 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
-    "tags": [
-      "线性代数学习与题库训练",
-      "基础考点"
-    ],
-    "difficulty": "medium",
-    "chapter": "course-1",
+    "answer": ["B"],
+    "explanation": "单位矩阵 E 在矩阵乘法中的作用类似数字 1：AE = EA = A。它主对角线全为 1、其余元素为 0。注意不要与逆矩阵混淆：只有 A 可逆时才存在 A⁻¹ 满足 AA⁻¹ = E。",
+    "tags": ["矩阵", "单位矩阵"],
+    "difficulty": "easy",
+    "chapter": "mod-linear-algebra-c-2",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 2
   },
   {
     "id": "mod-linear-algebra-q-3",
-    "slug": "question-course-2-4",
+    "slug": "question-3",
     "type": "single",
-    "stem": "在学习 [线性代数学习与题库训练] 的过程里，关于“线性代数学习与题库训练 API 接口规范与数据通信”的核心考点，以下表述最为准确的是？",
+    "stem": "设 A 是 3×4 矩阵，B 是 4×2 矩阵，则乘积 AB 是什么型的矩阵？",
     "options": [
-      {
-        "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
-      },
-      {
-        "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
-      },
-      {
-        "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
-      },
-      {
-        "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
-      }
+      { "key": "A", "text": "3×2" },
+      { "key": "B", "text": "4×4" },
+      { "key": "C", "text": "2×3" },
+      { "key": "D", "text": "AB 无意义，不能相乘" }
     ],
-    "answer": [
-      "0"
-    ],
-    "explanation": "关于“线性代数学习与题库训练 API 接口规范与数据通信”的正确答案为 A。解析：在 线性代数学习与题库训练 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
-    "tags": [
-      "线性代数学习与题库训练",
-      "基础考点"
-    ],
-    "difficulty": "medium",
-    "chapter": "course-2",
+    "answer": ["A"],
+    "explanation": "矩阵可乘的条件是左矩阵的列数等于右矩阵的行数：A 的列数 4 = B 的行数 4，可乘；结果取\"左行右列\"，即 3×2。反过来 BA（2 列对 3 行）则无意义。矩阵乘法维度规则是后续一切运算的基础，必须熟练。",
+    "tags": ["矩阵", "矩阵乘法"],
+    "difficulty": "easy",
+    "chapter": "mod-linear-algebra-c-3",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 2
   },
   {
     "id": "mod-linear-algebra-q-4",
-    "slug": "question-course-2-5",
+    "slug": "question-4",
     "type": "single",
-    "stem": "在学习 [线性代数学习与题库训练] 的过程里，关于“线性代数学习与题库训练 核心控制器与数据校验机制”的核心考点，以下表述最为准确的是？",
+    "stem": "设 A、B 为同阶可乘方阵，关于转置运算，下列等式正确的是哪一个？",
     "options": [
-      {
-        "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
-      },
-      {
-        "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
-      },
-      {
-        "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
-      },
-      {
-        "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
-      }
+      { "key": "A", "text": "(AB)ᵀ = AᵀBᵀ" },
+      { "key": "B", "text": "(AB)ᵀ = BᵀAᵀ" },
+      { "key": "C", "text": "(AB)ᵀ = AB" },
+      { "key": "D", "text": "(AB)ᵀ = BA" }
     ],
-    "answer": [
-      "0"
-    ],
-    "explanation": "关于“线性代数学习与题库训练 核心控制器与数据校验机制”的正确答案为 A。解析：在 线性代数学习与题库训练 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
-    "tags": [
-      "线性代数学习与题库训练",
-      "基础考点"
-    ],
-    "difficulty": "medium",
-    "chapter": "course-2",
+    "answer": ["B"],
+    "explanation": "乘积的转置要交换顺序：(AB)ᵀ = BᵀAᵀ，这称为\"穿脱原则\"（像穿衣脱衣顺序相反）。同样的规律也适用于逆：(AB)⁻¹ = B⁻¹A⁻¹。选 A 是最常见的错误——由于矩阵乘法不满足交换律，AᵀBᵀ 一般不等于 BᵀAᵀ。",
+    "tags": ["矩阵", "转置"],
+    "difficulty": "easy",
+    "chapter": "mod-linear-algebra-c-1",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 2
   },
   {
     "id": "mod-linear-algebra-q-5",
-    "slug": "question-course-3-6",
+    "slug": "question-5",
     "type": "single",
-    "stem": "在学习 [线性代数学习与题库训练] 的过程里，关于“线性代数学习与题库训练 缓存优化与垃圾回收调优”的核心考点，以下表述最为准确的是？",
+    "stem": "设 A 为 3 阶方阵，且 |A| = 2，则 |2A| 等于多少？",
     "options": [
-      {
-        "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
-      },
-      {
-        "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
-      },
-      {
-        "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
-      },
-      {
-        "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
-      }
+      { "key": "A", "text": "4" },
+      { "key": "B", "text": "6" },
+      { "key": "C", "text": "16" },
+      { "key": "D", "text": "8" }
     ],
-    "answer": [
-      "0"
-    ],
-    "explanation": "关于“线性代数学习与题库训练 缓存优化与垃圾回收调优”的正确答案为 A。解析：在 线性代数学习与题库训练 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
-    "tags": [
-      "线性代数学习与题库训练",
-      "基础考点"
-    ],
+    "answer": ["C"],
+    "explanation": "数乘矩阵是给每一行都乘 2，而行列式每提出一行的公因子就乘一次 2，n 阶方阵共 n 行，所以 |kA| = kⁿ|A|。本题 |2A| = 2³ × 2 = 16。选 A（2×2）的同学把 |kA| 误当成 k|A|，这是行列式与矩阵数乘最经典的混淆点。",
+    "tags": ["行列式", "数乘"],
     "difficulty": "medium",
-    "chapter": "course-3",
+    "chapter": "mod-linear-algebra-c-2",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-linear-algebra-q-6",
+    "slug": "question-6",
+    "type": "single",
+    "stem": "n 阶方阵 A 可逆的充分必要条件是下列哪一项？",
+    "options": [
+      { "key": "A", "text": "|A| ≠ 0" },
+      { "key": "B", "text": "A 是对称矩阵" },
+      { "key": "C", "text": "A 的元素都不为零" },
+      { "key": "D", "text": "A 的主对角线元素都不为零" }
+    ],
+    "answer": ["A"],
+    "explanation": "A 可逆 ⇔ |A| ≠ 0 ⇔ r(A) = n ⇔ A 的行（列）向量组线性无关 ⇔ Ax = 0 只有零解，这一串等价条件是线性代数的主线。B 对称与可逆无关（零矩阵也对称）；C、D 都既不充分也不必要，例如 [[1,1],[1,1]] 元素全非零却不可逆。",
+    "tags": ["矩阵", "可逆矩阵"],
+    "difficulty": "medium",
+    "chapter": "mod-linear-algebra-c-3",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-linear-algebra-q-7",
+    "slug": "question-7",
+    "type": "single",
+    "stem": "下列向量组中，必定线性相关的是哪一组？",
+    "options": [
+      { "key": "A", "text": "含有零向量的向量组" },
+      { "key": "B", "text": "由两个不成比例的非零向量组成的向量组" },
+      { "key": "C", "text": "n 维空间中的 n 个标准单位向量" },
+      { "key": "D", "text": "任意一个单独的非零向量" }
+    ],
+    "answer": ["A"],
+    "explanation": "若组中含零向量，取零向量的系数为 1、其余为 0，即得系数不全为零的线性组合等于零向量，故必线性相关。B 中两向量不成比例即线性无关；C 标准单位向量组 e₁,…,eₙ 是线性无关的典型例子（构成标准基）；D 单个非零向量必线性无关。",
+    "tags": ["向量组", "线性相关"],
+    "difficulty": "medium",
+    "chapter": "mod-linear-algebra-c-1",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-linear-algebra-q-8",
+    "slug": "question-8",
+    "type": "single",
+    "stem": "设 A 为 m×n 矩阵，齐次线性方程组 Ax = 0 有非零解的充分必要条件是什么？",
+    "options": [
+      { "key": "A", "text": "r(A) < n（系数矩阵的秩小于未知数个数）" },
+      { "key": "B", "text": "r(A) = n" },
+      { "key": "C", "text": "m < n 恒不成立" },
+      { "key": "D", "text": "|A| ≠ 0" }
+    ],
+    "answer": ["A"],
+    "explanation": "齐次方程组必有零解，是否有非零解取决于自由未知量：r(A) < n 时存在 n − r(A) 个自由未知量，解空间维数为 n − r(A) > 0，故有无穷多非零解；r(A) = n 时只有零解。特别地，当方程个数 m < n 时必有 r(A) ≤ m < n，一定有非零解。D 只对方阵有意义，且 |A| ≠ 0 恰好对应只有零解。",
+    "tags": ["线性方程组", "秩"],
+    "difficulty": "medium",
+    "chapter": "mod-linear-algebra-c-2",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-linear-algebra-q-9",
+    "slug": "question-9",
+    "type": "single",
+    "stem": "非齐次线性方程组 Ax = b（A 为 m×n 矩阵）有解的充分必要条件是什么？",
+    "options": [
+      { "key": "A", "text": "r(A) = r(A|b)，即系数矩阵与增广矩阵的秩相等" },
+      { "key": "B", "text": "r(A) < r(A|b)" },
+      { "key": "C", "text": "b 是零向量" },
+      { "key": "D", "text": "A 是方阵" }
+    ],
+    "answer": ["A"],
+    "explanation": "Ax = b 有解 ⇔ b 能由 A 的列向量组线性表示 ⇔ 把 b 加进去不增加秩，即 r(A) = r(A|b)。在此基础上：若该秩等于 n 则解唯一，小于 n 则有无穷多解。r(A) < r(A|b) 恰是无解的情形（化行阶梯后出现 0 = 非零 的矛盾方程）。",
+    "tags": ["线性方程组", "增广矩阵"],
+    "difficulty": "medium",
+    "chapter": "mod-linear-algebra-c-3",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-linear-algebra-q-10",
+    "slug": "question-10",
+    "type": "single",
+    "stem": "设 3 阶方阵 A 的特征值为 1、2、3，则 |A| 等于多少？",
+    "options": [
+      { "key": "A", "text": "6" },
+      { "key": "B", "text": "5" },
+      { "key": "C", "text": "1" },
+      { "key": "D", "text": "0" }
+    ],
+    "answer": ["A"],
+    "explanation": "方阵的行列式等于其全部特征值的乘积：|A| = 1×2×3 = 6；而迹（主对角线元素之和）等于特征值之和：tr(A) = 1+2+3 = 6。这两条性质来自特征多项式的韦达定理，是考研和期末的高频结论。选 B 的同学误用了求和。",
+    "tags": ["特征值", "行列式"],
+    "difficulty": "medium",
+    "chapter": "mod-linear-algebra-c-1",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-linear-algebra-q-11",
+    "slug": "question-11",
+    "type": "single",
+    "stem": "关于实对称矩阵，下列说法正确的是哪一项？",
+    "options": [
+      { "key": "A", "text": "它的特征值可能是虚数" },
+      { "key": "B", "text": "属于不同特征值的特征向量必正交，且它必可正交对角化" },
+      { "key": "C", "text": "它一定是可逆矩阵" },
+      { "key": "D", "text": "它的秩一定等于阶数" }
+    ],
+    "answer": ["B"],
+    "explanation": "实对称矩阵的三大结论：特征值全为实数（A 错）；属于不同特征值的特征向量相互正交；必存在正交矩阵 Q 使 QᵀAQ 为对角阵（即可正交对角化），故 B 正确。C、D 错误：零矩阵、[[1,0],[0,0]] 都是实对称矩阵但不可逆、不满秩。该性质是二次型化标准形的理论基础。",
+    "tags": ["实对称矩阵", "特征值", "正交"],
+    "difficulty": "hard",
+    "chapter": "mod-linear-algebra-c-2",
+    "knowledge_points": [],
+    "estimated_time": 4
+  },
+  {
+    "id": "mod-linear-algebra-q-12",
+    "slug": "question-12",
+    "type": "single",
+    "stem": "设 A、B 为可乘矩阵，关于乘积的秩，下列不等式正确的是哪一个？",
+    "options": [
+      { "key": "A", "text": "r(AB) ≤ min{r(A), r(B)}" },
+      { "key": "B", "text": "r(AB) ≥ max{r(A), r(B)}" },
+      { "key": "C", "text": "r(AB) = r(A) + r(B)" },
+      { "key": "D", "text": "r(AB) = r(A) · r(B)" }
+    ],
+    "answer": ["A"],
+    "explanation": "AB 的列向量都是 A 的列向量的线性组合，故 r(AB) ≤ r(A)；同理按行看 r(AB) ≤ r(B)，合起来 r(AB) ≤ min{r(A), r(B)}——乘法只会\"降秩或保秩\"，不会升秩。极端例子：两个非零矩阵相乘可以得到零矩阵（秩为 0）。B、C、D 都不成立。",
+    "tags": ["秩", "矩阵乘法"],
+    "difficulty": "hard",
+    "chapter": "mod-linear-algebra-c-3",
+    "knowledge_points": [],
+    "estimated_time": 4
+  },
+  {
+    "id": "mod-linear-algebra-q-13",
+    "slug": "question-13",
+    "type": "single",
+    "stem": "二次型 f(x₁,x₂,x₃) = 2x₁² + x₂² + x₃² + 2x₁x₂ 对应的矩阵为 A = [[2,1,0],[1,1,0],[0,0,1]]。用顺序主子式判别法判断该二次型的正定性，结论是什么？",
+    "options": [
+      { "key": "A", "text": "正定，因为各阶顺序主子式依次为 2、1、1，全部大于零" },
+      { "key": "B", "text": "负定，因为存在小于零的顺序主子式" },
+      { "key": "C", "text": "不定，因为矩阵含有非对角非零元素" },
+      { "key": "D", "text": "无法判断，顺序主子式法只适用于对角矩阵" }
+    ],
+    "answer": ["A"],
+    "explanation": "顺序主子式：Δ₁ = 2 > 0；Δ₂ = |2 1; 1 1| = 2−1 = 1 > 0；Δ₃ = |A| = 1×(2−1) = 1 > 0。各阶顺序主子式全为正，故二次型正定（赫尔维茨判别法）。正定的等价条件还有：全部特征值大于零、存在可逆矩阵 C 使 A = CᵀC。C 项说法荒谬——非对角元素只说明二次型含交叉项，与正定性无直接关系。",
+    "tags": ["二次型", "正定", "顺序主子式"],
+    "difficulty": "hard",
+    "chapter": "mod-linear-algebra-c-1",
     "knowledge_points": [],
     "estimated_time": 5
   },
   {
-    "id": "mod-linear-algebra-q-6",
-    "slug": "question-course-3-7",
+    "id": "mod-linear-algebra-q-14",
+    "slug": "question-14",
     "type": "single",
-    "stem": "在学习 [线性代数学习与题库训练] 的过程里，关于“线性代数学习与题库训练 可观测性日志与分布式链路监控”的核心考点，以下表述最为准确的是？",
+    "stem": "已知向量 α = (1, 2, -1) 与 β = (2, a, 4) 正交（内积为零），则 a 的值是多少？",
     "options": [
-      {
-        "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
-      },
-      {
-        "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
-      },
-      {
-        "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
-      },
-      {
-        "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
-      }
+      { "key": "A", "text": "1" },
+      { "key": "B", "text": "-1" },
+      { "key": "C", "text": "3" },
+      { "key": "D", "text": "-3" }
     ],
-    "answer": [
-      "0"
-    ],
-    "explanation": "关于“线性代数学习与题库训练 可观测性日志与分布式链路监控”的正确答案为 A。解析：在 线性代数学习与题库训练 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
-    "tags": [
-      "线性代数学习与题库训练",
-      "基础考点"
-    ],
+    "answer": ["A"],
+    "explanation": "正交即内积为零：α·β = 1×2 + 2×a + (−1)×4 = 2 + 2a − 4 = 2a − 2 = 0，解得 a = 1。内积计算是施密特正交化、正交矩阵、二次型正交变换的基本功，务必细心处理负号。",
+    "tags": ["内积", "正交"],
     "difficulty": "medium",
-    "chapter": "course-3",
+    "chapter": "mod-linear-algebra-c-2",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-linear-algebra-q-15",
+    "slug": "question-15",
+    "type": "multiple",
+    "stem": "下列哪些情形可以直接断定 n 阶行列式的值为零？",
+    "options": [
+      { "key": "A", "text": "行列式中有两行元素完全相同" },
+      { "key": "B", "text": "行列式中有一行元素全为零" },
+      { "key": "C", "text": "行列式中有两行元素对应成比例" },
+      { "key": "D", "text": "行列式对应的矩阵是对称矩阵" }
+    ],
+    "answer": ["A", "B", "C"],
+    "explanation": "两行相同（A）：交换这两行行列式变号但值不变，故 D = −D，D = 0；一行全零（B）：按该行展开每项都含因子 0；两行成比例（C）：提出比例系数后化为两行相同。这三条本质上都对应\"行向量组线性相关\"。D 错误：对称矩阵的行列式完全可以非零，例如单位矩阵 |E| = 1。",
+    "tags": ["行列式"],
+    "difficulty": "easy",
+    "chapter": "mod-linear-algebra-c-3",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-linear-algebra-q-16",
+    "slug": "question-16",
+    "type": "multiple",
+    "stem": "设 A 为 n 阶方阵，下列哪些条件与\"A 可逆\"等价？",
+    "options": [
+      { "key": "A", "text": "|A| ≠ 0" },
+      { "key": "B", "text": "r(A) = n" },
+      { "key": "C", "text": "齐次方程组 Ax = 0 只有零解" },
+      { "key": "D", "text": "A 是实对称矩阵" }
+    ],
+    "answer": ["A", "B", "C"],
+    "explanation": "可逆的等价条件链：A 可逆 ⇔ |A| ≠ 0 ⇔ r(A) = n（满秩）⇔ 行（列）向量组线性无关 ⇔ Ax = 0 只有零解 ⇔ 对任意 b，Ax = b 有唯一解 ⇔ A 可表示为初等矩阵的乘积。D 与可逆无关：对称矩阵可以奇异（如零矩阵），非对称矩阵也可以可逆。",
+    "tags": ["可逆矩阵", "秩"],
+    "difficulty": "medium",
+    "chapter": "mod-linear-algebra-c-1",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-linear-algebra-q-17",
+    "slug": "question-17",
+    "type": "multiple",
+    "stem": "设矩阵 A 与 B 相似（存在可逆矩阵 P 使 P⁻¹AP = B），则 A 与 B 必定相同的量有哪些？",
+    "options": [
+      { "key": "A", "text": "特征值（含重数）" },
+      { "key": "B", "text": "行列式" },
+      { "key": "C", "text": "迹（主对角线元素之和）" },
+      { "key": "D", "text": "特征向量" }
+    ],
+    "answer": ["A", "B", "C"],
+    "explanation": "相似矩阵有相同的特征多项式，因此特征值（A）、行列式（特征值之积，B）、迹（特征值之和，C）、秩都相同。但特征向量一般不同（D 错）：若 Aξ = λξ，则 B 对应特征向量是 P⁻¹ξ 而非 ξ 本身。\"相似不变量\"是判断两矩阵是否相似的必要条件，常用于排除法解题。",
+    "tags": ["相似矩阵", "特征值"],
+    "difficulty": "medium",
+    "chapter": "mod-linear-algebra-c-2",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-linear-algebra-q-18",
+    "slug": "question-18",
+    "type": "multiple",
+    "stem": "关于向量组 α₁, α₂, …, αₛ 线性无关，下列说法正确的有哪些？",
+    "options": [
+      { "key": "A", "text": "其中任何一个向量都不能由其余向量线性表示" },
+      { "key": "B", "text": "该向量组的秩等于向量个数 s" },
+      { "key": "C", "text": "只有当组合系数全为零时，线性组合才等于零向量" },
+      { "key": "D", "text": "当向量个数 s 大于向量维数 n 时，向量组仍可能线性无关" }
+    ],
+    "answer": ["A", "B", "C"],
+    "explanation": "C 是线性无关的定义；A 是其等价刻画（若某向量能被其余表示，移项即得非零系数组合为零）；B 也等价（秩 = 极大无关组所含向量个数 = s）。D 错误：n 维空间中任意 n+1 个向量必线性相关（个数超过维数必相关），这是一条重要定理，如 3 个二维向量一定线性相关。",
+    "tags": ["向量组", "线性无关", "秩"],
+    "difficulty": "medium",
+    "chapter": "mod-linear-algebra-c-3",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-linear-algebra-q-19",
+    "slug": "question-19",
+    "type": "judge",
+    "stem": "矩阵乘法一般不满足交换律，即 AB 与 BA 通常不相等。",
+    "options": [],
+    "answer": ["T"],
+    "explanation": "正确。即使 AB 与 BA 都有意义（如同阶方阵），二者一般也不相等，例如 A=[[1,1],[0,1]]、B=[[1,0],[1,1]] 时 AB=[[2,1],[1,1]] 而 BA=[[1,1],[1,2]]。只有特殊情形可交换，如 A 与 E、A 与 A⁻¹、A 与 kE。做题时展开 (A+B)² 必须写成 A²+AB+BA+B²，不能合并成 A²+2AB+B²。",
+    "tags": ["矩阵乘法"],
+    "difficulty": "easy",
+    "chapter": "mod-linear-algebra-c-1",
+    "knowledge_points": [],
+    "estimated_time": 1
+  },
+  {
+    "id": "mod-linear-algebra-q-20",
+    "slug": "question-20",
+    "type": "judge",
+    "stem": "任意方阵 A 的行列式与其转置的行列式相等，即 |Aᵀ| = |A|。",
+    "options": [],
+    "answer": ["T"],
+    "explanation": "正确。这是行列式的基本性质：转置不改变行列式的值。它的重要推论是——行列式中凡对\"行\"成立的性质，对\"列\"同样成立（如按列展开、列成比例值为零等），使我们在计算时可以行、列变换混用。",
+    "tags": ["行列式", "转置"],
+    "difficulty": "easy",
+    "chapter": "mod-linear-algebra-c-2",
+    "knowledge_points": [],
+    "estimated_time": 1
+  },
+  {
+    "id": "mod-linear-algebra-q-21",
+    "slug": "question-21",
+    "type": "judge",
+    "stem": "若矩阵满足 AB = O（零矩阵），则必有 A = O 或 B = O。",
+    "options": [],
+    "answer": ["F"],
+    "explanation": "错误。矩阵乘法存在\"零因子\"：两个非零矩阵的乘积可以是零矩阵，例如 A=[[1,0],[0,0]]、B=[[0,0],[0,1]]，AB=O 但 A、B 均非零。正确的结论是：AB = O 蕴含 r(A) + r(B) ≤ n。把数的消去律套用到矩阵上是初学者最常见的错误之一。",
+    "tags": ["矩阵乘法", "零矩阵"],
+    "difficulty": "medium",
+    "chapter": "mod-linear-algebra-c-3",
+    "knowledge_points": [],
+    "estimated_time": 1
+  },
+  {
+    "id": "mod-linear-algebra-q-22",
+    "slug": "question-22",
+    "type": "judge",
+    "stem": "若 n 阶方阵 A 有 n 个互不相同的特征值，则 A 必可对角化。",
+    "options": [],
+    "answer": ["T"],
+    "explanation": "正确。属于不同特征值的特征向量线性无关，n 个互异特征值就提供 n 个线性无关的特征向量，构成可逆矩阵 P 使 P⁻¹AP 为对角阵。注意这只是充分条件而非必要条件：有重特征值的矩阵（如单位矩阵，特征值全为 1）也可能可对角化，关键看每个特征值的几何重数是否等于代数重数。",
+    "tags": ["特征值", "对角化"],
+    "difficulty": "medium",
+    "chapter": "mod-linear-algebra-c-1",
+    "knowledge_points": [],
+    "estimated_time": 1
+  },
+  {
+    "id": "mod-linear-algebra-q-23",
+    "slug": "question-23",
+    "type": "short",
+    "stem": "3 阶单位矩阵 E 的行列式 |E| 的值是多少？（填一个数字）",
+    "options": [],
+    "answer": ["1"],
+    "explanation": "单位矩阵是对角线全为 1 的对角矩阵，其行列式等于对角元素之积：1×1×1 = 1。事实上任意阶单位矩阵的行列式都是 1，这也是\"可逆矩阵乘其逆行列式为 1\"（|A||A⁻¹| = |E| = 1）的依据。",
+    "tags": ["行列式", "单位矩阵"],
+    "difficulty": "easy",
+    "chapter": "mod-linear-algebra-c-2",
+    "knowledge_points": [],
+    "estimated_time": 2
+  },
+  {
+    "id": "mod-linear-algebra-q-24",
+    "slug": "question-24",
+    "type": "short",
+    "stem": "设 3 阶方阵 A 的特征值为 1、2、3，则 A 的迹 tr(A)（主对角线元素之和）等于多少？（填一个数字）",
+    "options": [],
+    "answer": ["6"],
+    "explanation": "矩阵的迹等于全部特征值之和：tr(A) = 1 + 2 + 3 = 6。这来自特征多项式 λ 的 n−1 次项系数与韦达定理的对应关系。配套结论：|A| 等于特征值之积（本例为 6）。已知特征值反求矩阵中的未知参数时，\"迹 = 特征值之和、行列式 = 特征值之积\"是最常用的两个方程。",
+    "tags": ["特征值", "迹"],
+    "difficulty": "hard",
+    "chapter": "mod-linear-algebra-c-3",
+    "knowledge_points": [],
+    "estimated_time": 4
   }
 ]
