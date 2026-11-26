@@ -2,7 +2,7 @@
   "name": "openskill-module-linear-algebra",
   "version": "1.0.0",
   "private": true,
-  "description": "OpenSkill Galaxy reusable static learning module template.",
+  "description": "面向大学线性代数期末复习专升本考研基础与数据科学入门",
   "type": "module",
   "scripts": {
     "dev": "vite",

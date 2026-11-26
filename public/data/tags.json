@@ -411,7 +411,8 @@
     "description": "线性代数标签：线性方程组",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "线性方程组"
+    "slug": "线性方程组-la-tag-046",
+    "editorialStatus": "draft"
   },
   {
     "id": "la-tag-047",
@@ -600,7 +601,8 @@
     "description": "线性代数标签：特征值",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "特征值"
+    "slug": "特征值-la-tag-067",
+    "editorialStatus": "draft"
   },
   {
     "id": "la-tag-068",
@@ -735,7 +737,8 @@
     "description": "线性代数标签：二次型",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "二次型"
+    "slug": "二次型-la-tag-082",
+    "editorialStatus": "draft"
   },
   {
     "id": "la-tag-083",
@@ -1671,7 +1674,8 @@
     "description": "线性代数标签：条件数",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "条件数"
+    "slug": "条件数-la-tag-186",
+    "editorialStatus": "draft"
   },
   {
     "id": "la-tag-187",
@@ -1932,7 +1936,8 @@
     "description": "线性代数标签：奇异值分解",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "奇异值分解"
+    "slug": "奇异值分解-la-tag-215",
+    "editorialStatus": "draft"
   },
   {
     "id": "la-tag-216",
@@ -2814,7 +2819,8 @@
     "description": "线性代数标签：矩阵",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "矩阵"
+    "slug": "矩阵-la-tag-313",
+    "editorialStatus": "draft"
   },
   {
     "id": "la-tag-314",
@@ -3111,7 +3117,8 @@
     "description": "线性代数标签：向量",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "向量"
+    "slug": "向量-la-tag-346",
+    "editorialStatus": "draft"
   },
   {
     "id": "la-tag-347",
@@ -3120,7 +3127,8 @@
     "description": "线性代数标签：坐标",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "坐标"
+    "slug": "坐标-la-tag-347",
+    "editorialStatus": "draft"
   },
   {
     "id": "la-tag-348",
@@ -3318,7 +3326,8 @@
     "description": "线性代数标签：半定规划",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "半定规划"
+    "slug": "半定规划-la-tag-369",
+    "editorialStatus": "draft"
   },
   {
     "id": "la-tag-370",
@@ -3453,7 +3462,8 @@
     "description": "线性代数标签：内积",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "内积"
+    "slug": "内积-la-tag-384",
+    "editorialStatus": "draft"
   },
   {
     "id": "la-tag-385",
@@ -3912,7 +3922,8 @@
     "description": "线性代数标签：柯西",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "柯西"
+    "slug": "柯西-la-tag-435",
+    "editorialStatus": "draft"
   },
   {
     "id": "la-tag-436",
@@ -4407,7 +4418,8 @@
     "description": "线性代数标签：增广拉格朗日",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "增广拉格朗日"
+    "slug": "增广拉格朗日-la-tag-490",
+    "editorialStatus": "draft"
   },
   {
     "id": "la-tag-491",
@@ -4488,7 +4500,8 @@
     "description": "线性代数标签：压缩",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "压缩"
+    "slug": "压缩-la-tag-499",
+    "editorialStatus": "draft"
   },
   {
     "id": "la-tag-500",

@@ -1,6 +1,7 @@
 {
-  "short_name": "OpenSkill Module",
-  "name": "OpenSkill Galaxy — 学习自测模块",
+  "short_name": "线性代数学习与题库训练",
+  "name": "OpenSkill Galaxy — 线性代数学习与题库训练",
+  "description": "面向大学线性代数学习者工科学生专升本考研数学基础复习和数据科学入门学习者提供行列式矩阵向量组线性方程组特征值二次型线性空间基础和综合题训练的静态学习模块。",
   "icons": [
     {
       "src": "favicon.svg",
@@ -8,9 +9,10 @@
       "sizes": "any"
     }
   ],
-  "start_url": ".",
-  "background_color": "#fbfbfd",
-  "theme_color": "#4f46e5",
+  "start_url": "/module-linear-algebra/",
+  "scope": "/module-linear-algebra/",
+  "background_color": "#f4f5fa",
+  "theme_color": "#3039c9",
   "display": "standalone",
   "orientation": "portrait"
 }

@@ -1,68 +1,67 @@
 [
   {
     "id": "mod-linear-algebra-c-1",
-    "title": "线性代数学习与题库训练 架构原理与初始化",
+    "title": "矩阵乘积与转置 / 行列式与逆矩阵",
     "slug": "course-1",
-    "summary": "深度探索 线性代数学习与题库训练 的设计理念、运行架构以及初始化配置引导。",
+    "summary": "例题研习覆盖矩阵、矩阵乘法、转置、行列式、数乘、可逆矩阵。",
     "order": 1,
     "difficulty": "easy",
-    "estimatedHours": 50,
+    "estimatedHours": 0.3,
     "lessons": [
       "mod-linear-algebra-l-1",
       "mod-linear-algebra-l-2"
     ],
     "tags": [
-      "线性代数",
-      "行列式",
       "矩阵",
-      "向量组",
-      "线性方程组",
-      "特征值",
-      "二次型"
+      "矩阵乘法",
+      "转置",
+      "行列式",
+      "数乘",
+      "可逆矩阵"
     ]
   },
   {
     "id": "mod-linear-algebra-c-2",
-    "title": "线性代数学习与题库训练 核心机制与开发实战",
+    "title": "向量组的线性相关性 / 秩与方程组的解",
     "slug": "course-2",
-    "summary": "掌握 线性代数学习与题库训练 的核心组件、API 接口调用以及本地开发调试。",
+    "summary": "例题研习覆盖向量组、线性相关、线性无关、秩、线性方程组、增广矩阵。",
     "order": 2,
     "difficulty": "easy",
-    "estimatedHours": 50,
+    "estimatedHours": 0.4,
     "lessons": [
       "mod-linear-algebra-l-3",
       "mod-linear-algebra-l-4"
     ],
     "tags": [
-      "线性代数",
-      "行列式",
-      "矩阵",
       "向量组",
+      "线性相关",
+      "线性无关",
+      "秩",
       "线性方程组",
-      "特征值",
-      "二次型"
+      "增广矩阵"
     ]
   },
   {
     "id": "mod-linear-algebra-c-3",
-    "title": "线性代数学习与题库训练 高级优化与生产部署",
+    "title": "特征值与相似变换 / 实对称矩阵与二次型",
     "slug": "course-3",
-    "summary": "学习如何进行系统性能监控调优、高可用集群部署与数据存储。",
+    "summary": "例题研习覆盖特征值、行列式、相似矩阵、实对称矩阵、正交、二次型、正定、顺序主子式。",
     "order": 3,
     "difficulty": "easy",
-    "estimatedHours": 50,
+    "estimatedHours": 0.5,
     "lessons": [
       "mod-linear-algebra-l-5",
       "mod-linear-algebra-l-6"
     ],
     "tags": [
-      "线性代数",
-      "行列式",
-      "矩阵",
-      "向量组",
-      "线性方程组",
       "特征值",
-      "二次型"
+      "行列式",
+      "相似矩阵",
+      "实对称矩阵",
+      "正交",
+      "二次型",
+      "正定",
+      "顺序主子式"
     ]
   }
 ]
